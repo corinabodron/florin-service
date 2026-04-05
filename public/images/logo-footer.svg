@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 64" width="200" height="64">
+  <rect x="0" y="4" width="56" height="56" rx="10" fill="#1B3A6B"/>
+  <rect x="4" y="8" width="48" height="48" rx="7" fill="none" stroke="#E8A020" stroke-width="2.5"/>
+  <text x="28" y="44" text-anchor="middle" font-family="Montserrat, Arial Black, sans-serif" font-weight="900" font-size="34" fill="#E8A020">F</text>
+  <text x="70" y="28" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="17" fill="#ffffff" letter-spacing="1">SERVICE</text>
+  <text x="70" y="48" font-family="Montserrat, Arial, sans-serif" font-weight="500" font-size="12" fill="#E8A020" letter-spacing="5">AUTO</text>
+</svg>

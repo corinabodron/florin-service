@@ -2,7 +2,7 @@
     <div class="container">
         <div class="footer__grid">
             <div class="footer__brand">
-                <img src="{{ asset('images/logo.svg') }}" alt="Florin Auto Service" class="footer__logo">
+                <img src="{{ asset('images/logo-footer.svg') }}" alt="Florin Auto Service" class="footer__logo">
                 <p class="footer__tagline">Mecanică de Încredere, de Ani de Zile</p>
                 <p class="footer__desc">Service auto cu experiență, echipă dedicată și prețuri corecte. Primul la care mergi, ultimul de care ai nevoie.</p>
             </div>

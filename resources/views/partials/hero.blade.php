@@ -3,8 +3,9 @@
         <img
             src="{{ asset('images/hero2.png') }}"
             class="hero__bg-photo"
-            alt="Mașină în service auto Florin"
-            loading="eager">
+            alt=""
+            loading="eager"
+            aria-hidden="true">
         <div class="hero__bg-overlay"></div>
     </div>
     <div class="hero__content">

@@ -1,4 +1,4 @@
-<section class="about" id="echipa">
+<section class="team" id="echipa">
     <div class="container">
         <div class="section__header">
             <p class="section__label">Oamenii Noștri</p>

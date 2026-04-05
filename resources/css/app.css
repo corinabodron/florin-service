@@ -1,26 +1,26 @@
 @import 'tailwindcss';
 
 :root {
-    --c-primary: #1B3A6B;
-    --c-primary-dark: #0F2347;
-    --c-accent: #E8A020;
-    --c-accent-dark: #C8861A;
-    --c-dark: #0D1B35;
-    --c-light: #F5F7FA;
+    --c-primary: #0D1F3C;
+    --c-primary-dark: #060E1E;
+    --c-accent: #BF7A00;
+    --c-accent-dark: #9E6500;
+    --c-dark: #050B18;
+    --c-light: #ECEEF2;
     --c-white: #FFFFFF;
-    --c-text: #2D3748;
-    --c-text-muted: #64748B;
-    --c-border: #E2E8F0;
+    --c-text: #1A202C;
+    --c-text-muted: #4A5568;
+    --c-border: #D4D8E0;
 
     --font: 'Montserrat', system-ui, sans-serif;
 
-    --shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.08);
-    --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.10);
-    --shadow-lg: 0 8px 40px rgba(0, 0, 0, 0.14);
+    --shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.10);
+    --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.15);
+    --shadow-lg: 0 8px 40px rgba(0, 0, 0, 0.22);
 
-    --radius: 12px;
-    --radius-sm: 6px;
-    --radius-lg: 20px;
+    --radius: 3px;
+    --radius-sm: 2px;
+    --radius-lg: 5px;
 
     --nav-height: 72px;
     --transition: 0.3s ease;
@@ -76,11 +76,12 @@ address {
     align-items: center;
     gap: 8px;
     padding: 14px 32px;
-    border-radius: 50px;
+    border-radius: 3px;
     font-family: var(--font);
     font-weight: 700;
     font-size: 0.95rem;
-    letter-spacing: 0.3px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
     cursor: pointer;
     border: 2px solid transparent;
     transition: background var(--transition), color var(--transition), border-color var(--transition), transform var(--transition), box-shadow var(--transition);
@@ -98,15 +99,15 @@ address {
 
 .btn--primary {
     background: var(--c-accent);
-    color: var(--c-primary-dark);
+    color: var(--c-white);
     border-color: var(--c-accent);
-    box-shadow: 0 4px 16px rgba(232, 160, 32, 0.35);
+    box-shadow: 0 4px 16px rgba(191, 122, 0, 0.30);
 }
 
 .btn--primary:hover {
     background: var(--c-accent-dark);
     border-color: var(--c-accent-dark);
-    box-shadow: 0 8px 24px rgba(232, 160, 32, 0.45);
+    box-shadow: 0 8px 24px rgba(191, 122, 0, 0.40);
 }
 
 .btn--outline {
@@ -122,12 +123,14 @@ address {
 
 .section__label {
     display: inline-block;
-    font-size: 0.75rem;
+    font-size: 0.72rem;
     font-weight: 700;
-    letter-spacing: 3px;
+    letter-spacing: 4px;
     text-transform: uppercase;
-    color: var(--c-accent);
+    color: var(--c-text-muted);
     margin-bottom: 12px;
+    padding-left: 14px;
+    border-left: 3px solid var(--c-accent);
 }
 
 .section__title {
@@ -222,10 +225,11 @@ address {
 
 .nav__link {
     padding: 8px 16px;
-    border-radius: 50px;
+    border-radius: 2px;
     font-weight: 600;
     font-size: 0.9rem;
     color: rgba(255, 255, 255, 0.9);
+    letter-spacing: 0.3px;
     transition: color var(--transition), background var(--transition);
 }
 
@@ -245,14 +249,17 @@ address {
 
 .nav__link--cta {
     background: var(--c-accent);
-    color: var(--c-primary-dark) !important;
+    color: var(--c-white) !important;
     font-weight: 700;
     padding: 10px 22px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    font-size: 0.82rem;
 }
 
 .nav__link--cta:hover {
     background: var(--c-accent-dark) !important;
-    color: var(--c-primary-dark) !important;
+    color: var(--c-white) !important;
 }
 
 .nav__toggle {
@@ -299,7 +306,7 @@ address {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    background: #0D1B35;
+    background: #060E1E;
     overflow: hidden;
     padding: var(--nav-height) 24px 80px;
 }
@@ -327,38 +334,49 @@ address {
 .hero__bg-overlay {
     position: absolute;
     inset: 0;
-    background:
-        linear-gradient(to bottom, rgba(13, 27, 53, 0.55) 0%, rgba(13, 27, 53, 0.45) 50%, rgba(13, 27, 53, 0.85) 100%),
-        linear-gradient(135deg, rgba(13, 27, 53, 0.5) 0%, transparent 60%);
+    /*background:*/
+    /*    linear-gradient(to bottom, rgba(6, 14, 30, 0.65) 0%, rgba(6, 14, 30, 0.50) 50%, rgba(6, 14, 30, 0.90) 100%),*/
+    /*    linear-gradient(135deg, rgba(6, 14, 30, 0.6) 0%, transparent 60%);*/
+    background: linear-gradient(#0d1b358c, #0d1b3573, #0d1b35d9), linear-gradient(135deg, #0d1b3580, #0000 60%);
 }
 
 .hero__content {
     position: relative;
     z-index: 1;
     text-align: center;
-    max-width: 800px;
+    max-width: 1100px;
 }
 
 .hero__label {
     display: inline-block;
-    font-size: 0.75rem;
+    font-size: 0.72rem;
     font-weight: 700;
-    letter-spacing: 3px;
+    letter-spacing: 4px;
     text-transform: uppercase;
-    color: var(--c-accent);
-    margin-bottom: 20px;
-    padding: 8px 20px;
-    border: 1px solid rgba(232, 160, 32, 0.4);
-    border-radius: 50px;
+    color: rgba(255, 255, 255, 0.45);
+    margin-bottom: 40px;
+    padding: 6px 18px;
+    border-left: 3px solid var(--c-accent);
+    border-radius: 0;
 }
 
 .hero__title {
-    font-size: clamp(2.2rem, 5vw, 3.6rem);
-    font-weight: 900;
+    font-size: clamp(1.8rem, 4.2vw, 3.6rem);
+    font-weight: 800;
     color: var(--c-white);
     line-height: 1.1;
-    margin-bottom: 24px;
-    letter-spacing: -0.5px;
+    margin-bottom: 40px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.hero__title-accent {
+    display: inline;
+    font-size: inherit;
+    font-weight: inherit;
+    color: inherit;
+    letter-spacing: inherit;
 }
 
 .hero__subtitle {
@@ -379,11 +397,12 @@ address {
     font-size: 0.95rem;
     font-weight: 600;
     color: rgba(255, 255, 255, 0.85);
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-left: 3px solid var(--c-accent);
+    border-radius: 0;
     padding: 10px 20px;
-    margin-bottom: 36px;
+    margin-bottom: 52px;
 }
 
 .hero__location-icon {
@@ -408,9 +427,9 @@ address {
     gap: 24px;
     justify-content: center;
     flex-wrap: wrap;
-    margin-top: 40px;
-    padding-top: 32px;
-    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    margin-top: 64px;
+    padding-top: 40px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .hero__badge {
@@ -426,7 +445,7 @@ address {
     display: block;
     font-size: 2.2rem;
     font-weight: 900;
-    color: var(--c-accent);
+    color: var(--c-white);
     line-height: 1;
 }
 
@@ -478,7 +497,7 @@ address {
     bottom: -24px;
     right: -24px;
     background: var(--c-accent);
-    color: var(--c-primary-dark);
+    color: var(--c-white);
     border-radius: var(--radius);
     padding: 20px 24px;
     text-align: center;
@@ -525,7 +544,7 @@ address {
     flex-shrink: 0;
     width: 44px;
     height: 44px;
-    background: rgba(27, 58, 107, 0.08);
+    background: rgba(13, 31, 60, 0.07);
     border-radius: var(--radius-sm);
     display: flex;
     align-items: center;
@@ -624,7 +643,7 @@ address {
     bottom: 24px;
     left: 24px;
     background: var(--c-accent);
-    color: var(--c-primary-dark);
+    color: var(--c-white);
     border-radius: var(--radius);
     padding: 14px 20px;
     display: flex;
@@ -673,13 +692,13 @@ address {
 .service-card:hover {
     transform: translateY(-4px);
     box-shadow: var(--shadow-lg);
-    border-color: rgba(27, 58, 107, 0.2);
+    border-color: rgba(13, 31, 60, 0.2);
 }
 
 .service-card__icon {
     width: 48px;
     height: 48px;
-    background: rgba(27, 58, 107, 0.07);
+    background: rgba(13, 31, 60, 0.07);
     border-radius: var(--radius-sm);
     display: flex;
     align-items: center;
@@ -719,6 +738,7 @@ address {
     gap: 28px;
     background: var(--c-white);
     border: 1px solid var(--c-border);
+    border-left: 3px solid var(--c-accent);
     border-radius: var(--radius-lg);
     padding: 32px 40px;
 }
@@ -733,17 +753,19 @@ address {
     display: inline-block;
     padding: 14px 28px;
     background: var(--c-accent);
-    color: var(--c-primary-dark);
+    color: var(--c-white);
     font-weight: 700;
-    font-size: 0.9rem;
-    border-radius: 50px;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    border-radius: 3px;
     transition: transform var(--transition), box-shadow var(--transition);
     white-space: nowrap;
 }
 
 .btn--accent:hover {
     transform: translateY(-2px);
-    box-shadow: 0 8px 20px rgba(232, 160, 32, 0.35);
+    box-shadow: 0 8px 20px rgba(191, 122, 0, 0.35);
 }
 
 /* ---- TEAM ---- */
@@ -761,13 +783,14 @@ address {
 }
 
 .team-card--founder {
-    background: var(--c-light);
+    background: var(--c-white);
     border-radius: var(--radius-lg);
     overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
 }
 
 .team-card--founder .team-card__photo {
-    background: #ffffff;
+    background: #eef1f7;
     position: relative;
     height: 440px;
     display: flex;
@@ -807,13 +830,13 @@ address {
     top: 16px;
     left: 16px;
     background: var(--c-accent);
-    color: var(--c-primary-dark);
+    color: var(--c-white);
     font-size: 0.72rem;
     font-weight: 700;
     letter-spacing: 2px;
     text-transform: uppercase;
     padding: 6px 14px;
-    border-radius: 50px;
+    border-radius: 2px;
 }
 
 .team-card--founder .team-card__info {
@@ -823,7 +846,7 @@ address {
 .team-card__name {
     font-size: 1.15rem;
     font-weight: 800;
-    color: var(--c-primary);
+    color: var(--c-text);
     margin-bottom: 4px;
 }
 
@@ -846,11 +869,11 @@ address {
 .team-card__quote {
     padding: 16px 20px;
     border-left: 3px solid var(--c-accent);
-    background: var(--c-white);
+    background: rgba(255, 255, 255, 0.04);
     border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
     font-style: italic;
     font-size: 0.9rem;
-    color: var(--c-text);
+    color: rgba(255, 255, 255, 0.78);
 }
 
 .team__rest {
@@ -867,12 +890,13 @@ address {
     border-radius: var(--radius);
     padding: 20px;
     border: 1px solid var(--c-border);
-    transition: transform var(--transition), box-shadow var(--transition);
+    transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
 }
 
 .team-card--member:hover {
     transform: translateX(6px);
-    box-shadow: var(--shadow-sm);
+    border-color: rgba(232, 160, 32, 0.5);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
 }
 
 .team-card__photo--small {
@@ -880,7 +904,7 @@ address {
     height: 64px;
     border-radius: 50%;
     flex-shrink: 0;
-    background: var(--c-border);
+    background: #d8dde8;
     overflow: hidden;
 }
 
@@ -907,7 +931,7 @@ address {
 
 .programare {
     padding: 100px 0;
-    background: var(--c-white);
+    background: #0A1728;
 }
 
 .programare__layout {
@@ -920,14 +944,14 @@ address {
 .programare__title {
     font-size: 2.2rem;
     font-weight: 800;
-    color: var(--c-primary);
+    color: var(--c-white);
     line-height: 1.2;
     margin-bottom: 16px;
 }
 
 .programare__desc {
     font-size: 0.97rem;
-    color: var(--c-text-muted);
+    color: rgba(255, 255, 255, 0.65);
     line-height: 1.75;
     margin-bottom: 32px;
 }
@@ -943,7 +967,7 @@ address {
     align-items: center;
     gap: 12px;
     font-size: 0.92rem;
-    color: var(--c-text);
+    color: rgba(255, 255, 255, 0.80);
 }
 
 .programare__cue svg {
@@ -954,7 +978,8 @@ address {
 }
 
 .programare__form-wrap {
-    background: var(--c-light);
+    background: #0D1F3C;
+    border: 1px solid rgba(255, 255, 255, 0.08);
     border-radius: var(--radius-lg);
     padding: 40px;
 }
@@ -978,32 +1003,37 @@ address {
 }
 
 .form__label {
-    font-size: 0.78rem;
+    font-size: 0.72rem;
     font-weight: 700;
-    letter-spacing: 1px;
+    letter-spacing: 2px;
     text-transform: uppercase;
-    color: var(--c-primary);
+    color: rgba(255, 255, 255, 0.55);
 }
 
 .form__input,
 .form__select,
 .form__textarea {
-    background: var(--c-white);
-    border: 1px solid var(--c-border);
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
     border-radius: var(--radius-sm);
     padding: 12px 16px;
     font-size: 0.95rem;
-    color: var(--c-text);
+    color: var(--c-white);
     font-family: inherit;
     transition: border-color var(--transition), box-shadow var(--transition);
     outline: none;
 }
 
+.form__input::placeholder,
+.form__textarea::placeholder {
+    color: rgba(255, 255, 255, 0.25);
+}
+
 .form__input:focus,
 .form__select:focus,
 .form__textarea:focus {
-    border-color: var(--c-primary);
-    box-shadow: 0 0 0 3px rgba(27, 58, 107, 0.1);
+    border-color: var(--c-accent);
+    box-shadow: 0 0 0 3px rgba(191, 122, 0, 0.15);
 }
 
 .form__select {
@@ -1177,7 +1207,6 @@ address {
     height: 44px;
     width: auto;
     margin-bottom: 20px;
-    filter: brightness(0) invert(1);
     opacity: 0.9;
 }
 
@@ -1260,6 +1289,26 @@ address {
 .footer__credit {
     font-size: 0.82rem;
     color: rgba(255, 255, 255, 0.2);
+}
+
+/* ---- DARK SECTION TEXT OVERRIDES ---- */
+
+.programare .section__title {
+    color: var(--c-white);
+}
+
+.programare .section__desc {
+    color: rgba(255, 255, 255, 0.62);
+}
+
+.programare .section__label,
+.services__feature .section__label {
+    color: rgba(255, 255, 255, 0.45);
+}
+
+.form__select option {
+    background: #0D1F3C;
+    color: var(--c-white);
 }
 
 /* ---- ANIMATIONS ---- */
